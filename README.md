@@ -136,6 +136,17 @@ Retail-Inventory-Forecast-Dashboard/
 └── README.md
 ```
 
+## 🖼️ Screenshots
+
+**Overview tab**
+
+![Retail-Inventory-Forecast-Dashboard(1).jpg](Retail-Inventory-Forecast-Dashboard(1).jpg)
+
+**Recommendation tab**
+
+![Retail-Inventory-Forecast-Dashboard(2).jpg](Retail-Inventory-Forecast-Dashboard(2).jpg)
+
+
 ## 🎯 Business Value
 
 This solution can help retail inventory teams:
