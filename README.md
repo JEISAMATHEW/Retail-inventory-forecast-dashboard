@@ -126,7 +126,6 @@ LinkedIn Showcase
 Retail-Inventory-Forecast-Dashboard/
 │
 ├── sales_data.xlsx
-├── Retail-Inventory-Forecast-Dashboard.mp4
 ├── Retail-Inventory-Forecast-Dashboard.twbx
 ├── Retail-Inventory-Forecast-Dashboard.pptx
 ├── Retail-Inventory-Forecast-Dashboard.jpg
